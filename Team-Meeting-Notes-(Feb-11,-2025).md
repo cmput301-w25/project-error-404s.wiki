@@ -3,7 +3,7 @@ Attendees: Aakarsh Gupta, Esa Abuzar, Boru Jin, Krystal Kim, Chris Jang, Ivan Mi
 Objectives:
 - Finish Lab 6
 - Working on Project 2 
-> * Talking about project backlog (risk level, checkpoints, etc.)
+  - Talking about project backlog (risk level, checkpoints, etc.)
 > > * Risk level 0sp (highest risk)
 > * UI design w/ figma + color decision 
 > * CRC card

@@ -1,8 +1,8 @@
 Attendees: Aakarsh Gupta, Esa Abuzar, Boru Jin, Krystal Kim, Chris Jang, Ivan Mikrukou TA: Samuel Iwuchukwu
 
 Objectives:
-* Finish Lab 6
-* Working on Project 2 
+- Finish Lab 6
+- Working on Project 2 
 > * Talking about project backlog (risk level, checkpoints, etc.)
 > > * Risk level 0sp (highest risk)
 > * UI design w/ figma + color decision 

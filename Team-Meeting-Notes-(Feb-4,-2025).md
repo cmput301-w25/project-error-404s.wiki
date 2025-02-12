@@ -1,0 +1,1 @@
+Attendees: Aakarsh Gupta, Esa Abuzar, Boru Jin, Krystal Kim, Chris Jang TA: Samuel Iwuchukwu

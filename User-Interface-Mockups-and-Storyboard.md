@@ -1,3 +1,5 @@
+[Link to image directory](https://github.com/cmput301-w25/project-error-404s/tree/f2b4861cfe33b98a555009229a5813c59d2edcd5/images)
+
 **Storyboard**
 <img width="1264" alt="Screenshot 2025-02-22 at 8 25 50 AM" src="https://github.com/user-attachments/assets/666b31f5-eae2-40db-8333-59a2a2fc2e22" />
 <img width="975" alt="Screenshot 2025-02-22 at 8 26 10 AM" src="https://github.com/user-attachments/assets/d9e491c4-3260-46e2-8879-2cebbc3337bb" />
@@ -11,6 +13,3 @@
 <img width="1267" alt="Screenshot 2025-02-22 at 9 17 59 AM" src="https://github.com/user-attachments/assets/9946f3ce-726c-4344-adf1-1f2c2391195a" />
 <img width="1735" alt="Screenshot 2025-02-22 at 9 18 11 AM" src="https://github.com/user-attachments/assets/8b09e826-7ca3-4247-8567-6b1152ce5c90" />
 <img width="1684" alt="Screenshot 2025-02-22 at 9 18 21 AM" src="https://github.com/user-attachments/assets/c0558faf-8f61-48e0-8a40-26f4a6de3acb" />
-
-
-[UI and Storyboard](https://www.figma.com/design/wJ3F4qskBMezqUSG2KxgkX/Krystal-Kim's-team-library?node-id=0-1&t=IMVZeb3GeCCoPave-1)

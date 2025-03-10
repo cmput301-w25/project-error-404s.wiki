@@ -1,1 +1,1 @@
-![error404_proj drawio (1)](https://github.com/user-attachments/assets/3aee2099-2425-4189-b3c2-3b7b90f3ac41)
+![error404_proj drawio (2)](https://github.com/user-attachments/assets/2c3b0aa7-186a-4a38-b2e9-6431e98a71c3)
